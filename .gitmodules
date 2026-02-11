@@ -1,0 +1,3 @@
+[submodule "zmk-keyboard-mini_rev1"]
+	path = zmk-keyboard-mini_rev1
+	url = git@github.com:Anders-Steen/zmk-keyboard-mini_rev1.git
